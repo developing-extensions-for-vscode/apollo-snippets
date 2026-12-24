@@ -1,0 +1,73 @@
+{
+  "name": "apollo-snippets",
+  "displayName": "Apollo Snippets",
+  "description": "Basic snippets for Apollo",
+  "version": "0.0.3",
+  "publisher": "EstevamSouza",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.22.0"
+  },
+  "icon": "images/logo.png",
+  "galleryBanner": {
+    "color": "#524763",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/estevam5s/apollo-snippets.git"
+  },
+  "bugs": {
+    "url": "https://github.com/estevam5s/apollo-snippets/issues"
+  },
+  "author": {
+    "email": "estevamsouzalaureth@gmail.com",
+    "name": "Estevam Souza",
+    "url": "https://github.com/estevam5s"
+  },
+  "homepage": "https://github.com/estevam5s/apollo-snippets#readme",
+  "sponsor": {
+    "url": "https://github.com/sponsors/estevam5s"
+  },
+  "preview": false,
+  "capabilities": {
+    "virtualWorkspaces": true,
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  },
+  "keywords": [
+    "jsx",
+    "Apollo",
+    "JavaScript",
+    "GraphQL",
+    "React"
+  ],
+  "categories": [
+    "Snippets"
+  ],
+  "contributes": {
+    "snippets": [
+      {
+        "language": "javascriptreact",
+        "path": "./snippets/snippets.json"
+      },
+      {
+        "language": "javascriptreact",
+        "path": "./snippets/jsSnippets.json"
+      },
+      {
+        "language": "typescriptreact",
+        "path": "./snippets/snippets.json"
+      },
+      {
+        "language": "typescriptreact",
+        "path": "./snippets/jsSnippets.json"
+      }
+    ]
+  },
+  "scripts": {
+    "verificar": "node scripts/verificar.mjs",
+    "empacotar": "npx --yes @vscode/vsce@3 package"
+  }
+}
